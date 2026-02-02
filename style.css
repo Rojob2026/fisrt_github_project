@@ -1,0 +1,27 @@
+table{
+    width: 500px;
+    height: 200px;
+    border: 3px solid rgb(128, 41, 0);
+    border-collapse: collapse;
+    margin: 100px 100px;
+    
+}
+
+table th {
+    color: blue;
+    background: yellowgreen;
+    border: 2px solid green;
+}
+
+table  td {
+    color: tomato;
+    background: antiquewhite;
+    border: 2px solid green;
+    padding: 20px;
+
+}
+
+table  td:hover {
+    color: rgb(245, 243, 247);
+    background: black;
+}
